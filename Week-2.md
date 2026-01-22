@@ -2,7 +2,7 @@
 In Week 2, we're diving into Packet Tracer and we downloaded the Windows Virtual Machines.
 ## Lab 1-0
 Got into our Kali machines, used IPADDR to find IP vals for my Kali Virtual machine.
-<img width="300" height="200" alt="lab1networking150ashish" src="https://github.com/user-attachments/assets/fa7c84fb-fd68-45f9-aa57-9bbd305c40ed" />
+<img width="350" height="225" alt="lab1networking150ashish" src="https://github.com/user-attachments/assets/fa7c84fb-fd68-45f9-aa57-9bbd305c40ed" />
 
 ### Lab 2-0
 Got into our Windows Machine, used IPCONFIG /ALL to find all IP vals for my Windows Virtual machine.!
