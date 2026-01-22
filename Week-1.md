@@ -1,3 +1,4 @@
+# Reflection
 DURING WEEK ONE WE WENT OVER THE OSI MODEL AND WHAT NETWORKING IS. PACKETS.... OOOOH.
 
 I wanna learn more about IPS and how switches allocate/learn IPS.
