@@ -1,1 +1,1 @@
-In Week 2, we're diving into Packet Tracer and we downloaded the Windows Virtual Machines.
+#In Week 2, we're diving into Packet Tracer and we downloaded the Windows Virtual Machines.
