@@ -102,3 +102,5 @@ Deliverable 3:
 
 Partner's MAC address: 1c:69:7a:a6:48:eb
 It matches! because... my friend (192.168.1.100) is on the same LAN/broadcast domain as me.
+
+I did not have a proper partner because I am doing this assignment late. Sorry about that again Mr Ginter. But while pinging your ip addy ending in .100 I was able to find the source and destination mac addresses. I think as a hypothesis, from both perspectives wouldnt the destination and source just be flipped on certain packets? While remaining within the same broadcast domain.
