@@ -76,3 +76,29 @@ Solution: Filter arp req
 
 ARP is used to translate IP addresses (Layer 3) to MAC addresses (Layer 2) on a local network. When a device needs to communicate with another device on the same subnet, it broadcasts an ARP request asking "who has this IP address?" and the device with that IP responds with its MAC address.
 
+
+
+
+Lab 3-2
+
+Deliverable 1: 
+
+<img width="602" height="470" alt="image" src="https://github.com/user-attachments/assets/85b045b7-8251-4ed9-a3a6-d2158875fc9c" />
+
+Source MAC: 4c:6d:58:1a:df:3c (JuniperNetwo_1a:df:3c)
+Destination MAC: 08:00:27:00:fd:9d (PCSsystemtec_00:fd:9d)
+
+This is NOT Google's MAC address. This is my default gateway/router's MAC address right..? Looks like a Juniper Networks device, the router probably received the packet from Google and then forwarded it to me with its own MAC as the source on my local Lan
+
+Deliverable 2: Neighbor IP 
+
+Source MAC in ping reply: 1c:69:7a:a6:48:eb
+Destination MAC in ping reply: 08:00:27:00:fd:9d
+
+<img width="766" height="1070" alt="image" src="https://github.com/user-attachments/assets/f7277147-4742-409f-b83f-030852a5c22b" />
+
+Deliverable 3: 
+<img width="522" height="84" alt="image" src="https://github.com/user-attachments/assets/f6849b08-f1bf-49d2-8506-83c1566447a9" />
+
+Partner's MAC address: 1c:69:7a:a6:48:eb
+It matches! because... my friend (192.168.1.100) is on the same LAN/broadcast domain as me.
