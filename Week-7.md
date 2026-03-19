@@ -3,13 +3,13 @@ Lab 7-1 Introduction to Traceroute
 <img width="552" height="207" alt="{7CDF5AC7-6015-46D3-8A49-6093582CED60}" src="https://github.com/user-attachments/assets/4aefb41e-e7d9-4096-a2b5-da265221d09d" />
 
 Q1...
-TTL// 1
-SOURCE IP// 192.168.1.121
-DESTINATION IP// 132.198.255.246
+TTL: 1
+SOURCE IP: 192.168.1.121
+DESTINATION IP: 132.198.255.246
 
 Q2...
-Source IP// 192.168.1.252
-DESTINATION IP// 192.168.1.121
+Source IP: 192.168.1.252
+DESTINATION IP: 192.168.1.121
 
 Q3... How many TTL exceeded from 192.168.1.252
 130,132,134 ---- 3 packets
