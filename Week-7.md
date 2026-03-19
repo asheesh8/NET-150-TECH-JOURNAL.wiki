@@ -11,7 +11,7 @@ Q2...
 Source IP: 192.168.1.252
 DESTINATION IP: 192.168.1.121
 
-Q3... How many TTL exceeded from 192.168.1.252:      
+Q3... How many TTL exceeded from 192.168.1.252:::: 
 130,132,134 ---- 3 packets
 
 Q4.. UNIQUE SOURCE IP + PRECEDING TTL:      
