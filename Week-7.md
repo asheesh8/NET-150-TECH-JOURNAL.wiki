@@ -14,10 +14,10 @@ DESTINATION IP: 192.168.1.121
 Q3... How many TTL exceeded from 192.168.1.252
 130,132,134 ---- 3 packets
 
-Q4.. UNIQUE SOURCE IP + PRECEDING TTL
-     192.168.1.252       1
-     10.0.0.112          2
-     10.0.2.2            3
+Q4.. UNIQUE SOURCE IP + PRECEDING TTL:      
+     192.168.1.252   +    1
+     10.0.0.112     +     2
+     10.0.2.2      +      3
 
 Q5... PING REPLY IP (SUCESSFUL)
 132.198.255.246 - packets 368,370,372
