@@ -60,3 +60,25 @@
 **Some Troubleshooting:**
 1 - show ip ospf neighbor first was empty on R1 at first but I learned OSPF needs configured to form adjacent first.
 2 - Once all the 3 routers were done, neighbors shown auto.
+
+
+# Lab 10-3 Simple 2-Network Packet Tracer Lab
+
+## Deliverable 1 - <img width="597" height="347" alt="Screenshot 2026-04-04 152210" src="https://github.com/user-attachments/assets/76c30561-1b4c-4b24-a9ca-dcee131a8276" />
+## Deliverable 2 -<img width="500" height="700" alt="Screenshot 2026-04-04 145701" src="https://github.com/user-attachments/assets/957edc93-09a6-4702-b67e-686383d5da8c" />
+### SRC ADDR: 00D0.FFA3.AD3E (MAC)
+### DEST ADDR: 00D0.BCD4.2501 (MAC)
+### SRC IP: 192.168.3.2
+### DST IP: 192.168.1.2		
+## Deliverable 3 - <img width="500" height="400" alt="Screenshot 2026-04-04 150006" src="https://github.com/user-attachments/assets/fa4ff78a-5c7a-401c-8ca8-d1440e01eaee" />
+
+## Tech Journal Entry 
+### In the SIMULATION MODE, it lets you watch packets move hop by hop through the network instead of everything just happening instantly. 
+### Actually really useful for seeing exactly where traffic goes and checking packet info at each device. Sometimes it's hard to just keep tack.
+### AND TO SAVE THE ROUTER CONFIG - go to the Config tab and hit Save NVRAM. Do this or all your settings get wiped when the router reboots.
+
+## Any tips I have?
+
+### Fast Forward button = links back quick after reboot
+### The first ping timing out is normal
+
